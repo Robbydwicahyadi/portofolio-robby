@@ -19,7 +19,6 @@ const defaultProfile = {
   name: 'Robby Dwi Cahyadi',
   nim: '2403311066',
   campus: 'Universitas Satya Terra Bhinneka',
-  studyClass: 'IF C Pagi',
   focus: 'Web, Mobile & UI/UX Design',
   location: 'Medan, Sumatera Utara',
   instagram: 'https://www.instagram.com/rbby_16/',
@@ -153,7 +152,6 @@ function renderProfile(profile) {
   document.getElementById('profileName').textContent = profile.name;
   document.getElementById('profileNim').textContent = profile.nim ? `NIM: ${profile.nim}` : '';
   document.getElementById('profileCampus').textContent = profile.campus;
-  document.getElementById('profileClass').textContent = profile.studyClass;
   document.getElementById('profileFocus').textContent = profile.focus;
   document.getElementById('profileLocation').textContent = profile.location;
   document.getElementById('footerProfileName').textContent = profile.name;
