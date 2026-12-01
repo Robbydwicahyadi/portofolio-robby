@@ -13,14 +13,14 @@ const profileForm = document.getElementById('profileForm');
 const profileFormMessage = document.getElementById('profileFormMessage');
 const profileAvatar = document.getElementById('profileAvatar');
 const profileStorageKey = 'robbyPortfolioProfile';
+const fixedEmail = 'robydwicahyadi@gmail.com';
+const fixedPhone = '081264242997';
 const defaultProfile = {
   name: 'Robby Dwi Cahyadi',
   nim: '2403311066',
   campus: 'Universitas Satya Terra Bhinneka',
   focus: 'Web, Mobile & UI/UX Design',
   location: 'Medan, Sumatera Utara',
-  email: '',
-  phone: '',
   instagram: 'https://www.instagram.com/rbby_16/',
   github: 'https://github.com/Robbydwicahyadi',
   photo: ''
@@ -169,10 +169,10 @@ function renderProfile(profile) {
     profileAvatar.setAttribute('aria-label', `Inisial profil ${initialsFor(profile.name)}`);
   }
 
-  setPhoneLink(document.getElementById('profilePhone'), profile.phone || '');
-  setPhoneLink(document.getElementById('footerProfilePhone'), profile.phone || '');
-  setContactLink(document.getElementById('profileEmail'), profile.email, true);
-  setContactLink(document.getElementById('footerProfileEmail'), profile.email, true);
+  setPhoneLink(document.getElementById('profilePhone'), fixedPhone);
+  setPhoneLink(document.getElementById('footerProfilePhone'), fixedPhone);
+  setContactLink(document.getElementById('profileEmail'), fixedEmail, true);
+  setContactLink(document.getElementById('footerProfileEmail'), fixedEmail, true);
   setContactLink(document.getElementById('profileInstagram'), profile.instagram, false);
   setContactLink(document.getElementById('footerProfileInstagram'), profile.instagram, false);
   setContactLink(document.getElementById('profileGithub'), profile.github, false);
@@ -261,11 +261,6 @@ profileForm.addEventListener('submit', async (event) => {
   const photoFile = formData.get('photo');
   const instagram = formData.get('instagram').trim();
   const github = formData.get('github').trim();
-  const phone = formData.get('phone').trim();
-  if (phone && !/^\+?[0-9\s().-]{7,20}$/.test(phone)) {
-    profileFormMessage.textContent = 'Masukkan nomor telepon yang valid, misalnya +62 812-3456-7890.';
-    return;
-  }
   if (!validProfileUrl(instagram) || !validProfileUrl(github)) {
     profileFormMessage.textContent = 'Tautan Instagram dan GitHub harus menggunakan alamat http:// atau https://.';
     return;
@@ -306,8 +301,8 @@ profileForm.addEventListener('submit', async (event) => {
     campus: formData.get('campus').trim(),
     focus: formData.get('focus').trim(),
     location: formData.get('location').trim(),
-    email: formData.get('email').trim(),
-    phone,
+    email: fixedEmail,
+    phone: fixedPhone,
     instagram,
     github,
     photo
