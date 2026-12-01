@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Mahasiswa - Robby Dwi Cahyadi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigasi -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Robby<span>.dev</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#keterampilan">Keterampilan</a></li>
+          <li><a href="#karya">Karya &amp; Proyek</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Bagian Perkenalan Singkat (Hero Section) -->
+  <section id="tentang" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Portofolio Mahasiswa • S1 Informatika</span>
+        <h1>Halo, Saya <span id="heroName">Robby Dwi Cahyadi</span></h1>
+        <p>
+          Mahasiswa Program Studi Informatika di Universitas Satya Terra Bhinneka (NIM: <span id="heroNim">2403311066</span>). 
+          Saya memiliki minat besar pada pengembangan aplikasi web modern, perancangan antarmuka (UI/UX), 
+          serta pengolahan citra digital dan pemrograman mobile.
+        </p>
+        <div class="hero-actions">
+          <a href="#karya" class="btn btn-primary">Lihat Karya Saya</a>
+          <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="profile-heading">
+          <div class="avatar-circle" id="profileAvatar" aria-label="Foto profil">RD</div>
+          <div>
+            <h3 id="profileName">Robby Dwi Cahyadi</h3>
+            <p class="nim" id="profileNim">NIM: 2403311066</p>
+          </div>
+        </div>
+        <div class="info-list">
+          <div><strong>Kampus:</strong> <span id="profileCampus">Universitas Satya Terra Bhinneka</span></div>
+          <div><strong>Fokus:</strong> <span id="profileFocus">Web, Mobile &amp; UI/UX Design</span></div>
+          <div><strong>Domisili:</strong> <span id="profileLocation">Medan, Sumatera Utara</span></div>
+        </div>
+        <div class="profile-contact" aria-label="Kontak profil">
+          <a id="profilePhone" hidden>Telepon</a>
+          <a id="profileEmail" hidden>Email</a>
+          <a id="profileInstagram" href="https://www.instagram.com/rbby_16/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a id="profileGithub" href="https://github.com/Robbydwicahyadi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <button class="btn btn-outline profile-edit-btn" id="editProfileButton" type="button">Edit Profil</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian Daftar Keterampilan -->
+  <section id="keterampilan" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Daftar Keterampilan</h2>
+        <p>Teknologi dan keahlian yang saya kuasai selama perkuliahan dan proyek mandiri.</p>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Pengembangan Web</h3>
+          <p>HTML5, CSS3, JavaScript (ES6+), Responsive Web Design, Git &amp; GitHub Deployment.</p>
+          <span class="skill-tag">Web</span>
+        </div>
+        <div class="skill-card">
+          <h3>Pemrograman &amp; Mobile</h3>
+          <p>Dart &amp; Flutter, Python, Algoritma Struktur Data, serta Pengolahan Citra Digital.</p>
+          <span class="skill-tag">Pemrograman</span>
+        </div>
+        <div class="skill-card">
+          <h3>Desain UI/UX &amp; Grafis</h3>
+          <p>Wireframing, Prototyping di Figma, Desain Poster Digital, dan Sistem Desain Antarmuka.</p>
+          <span class="skill-tag">Desain</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bagian Karya / Proyek dengan Filter JavaScript -->
+  <section id="karya" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Karya &amp; Proyek Mahasiswa</h2>
+        <p>Gunakan tombol filter di bawah untuk menyaring karya berdasarkan kategori.</p>
+      </div>
+
+      <!-- Tombol Filter JavaScript -->
+      <div class="filter-buttons" id="filterButtons">
+        <button class="filter-btn active" data-filter="semua">Semua Karya (4)</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="desain">Desain</button>
+        <button class="filter-btn" data-filter="pemrograman">Pemrograman</button>
+      </div>
+
+      <!-- Daftar Kartu Proyek (Minimal 3 karya sesuai tugas) -->
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Karya 1: Web -->
+        <article class="project-card" data-category="web">
+          <div class="project-banner banner-web">
+            <span>WEB APPLICATION</span>
+          </div>
+          <div class="project-body">
+            <span class="category-pill pill-web">Web</span>
+            <h3>Aplikasi Web Deteksi Tepi Citra Digital</h3>
+            <p>
+              Aplikasi berbasis browser menggunakan HTML5 Canvas dan JavaScript untuk memproses 
+              deteksi tepi metode Canny, LoG, DoG, dan Scharr secara real-time.
+            </p>
+            <div class="project-footer">
+              <small>HTML • CSS • JavaScript</small>
+              <button class="detail-btn" onclick="bukaDetail(
+                'Aplikasi Web Deteksi Tepi Citra Digital',
+                'Web',
+                'Proyek praktikum Pengolahan Citra Digital yang mengimplementasikan algoritma konvolusi Gaussian Blur, operator gradien Sobel/Scharr, Non-Maximum Suppression (Canny), serta Laplacian of Gaussian langsung di sisi klien tanpa server backend.'
+              )">Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Karya 2: Pemrograman -->
+        <article class="project-card" data-category="pemrograman">
+          <div class="project-banner banner-code">
+            <span>MOBILE &amp; DART</span>
+          </div>
+          <div class="project-body">
+            <span class="category-pill pill-code">Pemrograman</span>
+            <h3>Portal Akademik Mahasiswa (Flutter)</h3>
+            <p>
+              Aplikasi mobile untuk memantau Indeks Prestasi Semester (IPS 1–5), jadwal kuliah, 
+              manajemen daftar tugas, dan aktivitas kemahasiswaan.
+            </p>
+            <div class="project-footer">
+              <small>Dart • Flutter • Material 3</small>
+              <button class="detail-btn" onclick="bukaDetail(
+                'Portal Akademik Mahasiswa (Flutter)',
+                'Pemrograman',
+                'Aplikasi manajemen akademik berbasis Flutter dengan fitur perhitungan IPS dan IPK otomatis dari Semester 1 hingga 5, pengelola jadwal perkuliahan harian, serta pencatatan tugas dengan status penyelesaian.'
+              )">Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Karya 3: Desain -->
+        <article class="project-card" data-category="desain">
+          <div class="project-banner banner-design">
+            <span>UI/UX PROTOTYPE</span>
+          </div>
+          <div class="project-body">
+            <span class="category-pill pill-design">Desain</span>
+            <h3>Redesign UI/UX E-Learning Kampus</h3>
+            <p>
+              Perancangan ulang tata letak sistem pembelajaran daring agar lebih ramah pengguna 
+              di perangkat mobile dengan navigasi kartu yang bersih.
+            </p>
+            <div class="project-footer">
+              <small>Figma • Wireframe • Design System</small>
+              <button class="detail-btn" onclick="bukaDetail(
+                'Redesign UI/UX E-Learning Kampus',
+                'Desain',
+                'Studi kasus perancangan antarmuka pengguna untuk meningkatkan aksesibilitas mahasiswa saat mengunduh materi kuliah dan mengumpulkan tugas melalui layar smartphone.'
+              )">Detail</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Karya 4: Web -->
+        <article class="project-card" data-category="web">
+          <div class="project-banner banner-web2">
+            <span>CLOUD PORTFOLIO</span>
+          </div>
+          <div class="project-body">
+            <span class="category-pill pill-web">Web</span>
+            <h3>Website Portofolio &amp; Cloud Deployment</h3>
+            <p>
+              Website profil interaktif yang dikelola menggunakan Git version control di GitHub 
+              dan dipublikasikan secara otomatis melalui platform cloud Vercel.
+            </p>
+            <div class="project-footer">
+              <small>HTML • CSS • JS • Vercel</small>
+              <button class="detail-btn" onclick="bukaDetail(
+                'Website Portofolio & Cloud Deployment',
+                'Web',
+                'Implementasi alur kerja DevOps dasar dengan menghubungkan repositori GitHub ke Vercel untuk continuous deployment website statis secara cepat dan responsif.'
+              )">Detail</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Kontak -->
+  <footer id="kontak" class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 <span id="footerProfileName">Robby Dwi Cahyadi</span> (<span id="footerProfileNim">2403311066</span>) — <span id="footerProfileCampus">Universitas Satya Terra Bhinneka</span></p>
+      <div class="social-links">
+        <a id="footerProfilePhone" hidden>Telepon</a>
+        <a id="footerProfileEmail" hidden>Email</a>
+        <a id="footerProfileGithub" href="https://github.com/Robbydwicahyadi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a id="footerProfileInstagram" href="https://www.instagram.com/rbby_16/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Proyek -->
+  <div id="projectModal" class="modal">
+    <div class="modal-box">
+      <span class="close-btn" onclick="tutupDetail()">&times;</span>
+      <span id="modalCategory" class="category-pill pill-web">Kategori</span>
+      <h3 id="modalTitle">Judul Proyek</h3>
+      <p id="modalDesc">Deskripsi lengkap proyek akan tampil di sini.</p>
+      <button class="btn btn-primary" onclick="tutupDetail()">Tutup</button>
+    </div>
+  </div>
+
+  <!-- Modal Edit Profil -->
+  <div id="profileModal" class="modal" aria-hidden="true">
+    <div class="modal-box profile-modal-box">
+      <button class="close-btn" id="closeProfileModal" type="button" aria-label="Tutup form edit profil">&times;</button>
+      <h3>Edit Profil</h3>
+      <p class="profile-form-intro">Perbarui informasi profil dan tautan kontak Anda.</p>
+      <form id="profileForm">
+        <div class="profile-form-grid">
+          <label>Nama lengkap
+            <input name="name" type="text" required maxlength="80">
+          </label>
+          <label>NIM
+            <input name="nim" type="text" maxlength="30">
+          </label>
+          <label>Kampus
+            <input name="campus" type="text" maxlength="100">
+          </label>
+          <label>Fokus
+            <input name="focus" type="text" maxlength="100">
+          </label>
+          <label>Domisili
+            <input name="location" type="text" maxlength="100">
+          </label>
+          <label>Email
+            <input name="email" type="email" maxlength="150" placeholder="nama@email.com">
+          </label>
+          <label>Nomor telepon
+            <input name="phone" type="tel" maxlength="20" pattern="\+?[0-9\s().-]{7,20}" placeholder="+62 812-3456-7890">
+          </label>
+          <label>Link Instagram
+            <input name="instagram" type="url" placeholder="https://www.instagram.com/username/">
+          </label>
+          <label>Link GitHub
+            <input name="github" type="url" placeholder="https://github.com/username">
+          </label>
+          <label class="photo-upload">Foto profil
+            <input name="photo" type="file" accept="image/*">
+            <span class="form-help">Opsional, format gambar maksimal 2 MB.</span>
+          </label>
+        </div>
+        <p id="profileFormMessage" class="form-message" role="status" aria-live="polite"></p>
+        <div class="profile-form-actions">
+          <button class="btn btn-outline" id="cancelProfileEdit" type="button">Batal</button>
+          <button class="btn btn-primary" type="submit">Simpan Profil</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
