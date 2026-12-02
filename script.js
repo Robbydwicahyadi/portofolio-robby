@@ -23,7 +23,7 @@ const defaultProfile = {
   location: 'Medan, Sumatera Utara',
   instagram: 'https://www.instagram.com/rbby_16/',
   github: 'https://github.com/Robbydwicahyadi',
-  photo: ''
+  photo: 'profil.jpg'
 };
 
 filterButtons.forEach((button) => {
@@ -159,9 +159,10 @@ function renderProfile(profile) {
   document.getElementById('footerProfileCampus').textContent = profile.campus;
 
   profileAvatar.replaceChildren();
-  if (profile.photo) {
+  const profilePhoto = profile.photo || defaultProfile.photo;
+  if (profilePhoto) {
     const image = document.createElement('img');
-    image.src = profile.photo;
+    image.src = profilePhoto;
     image.alt = `Foto profil ${profile.name}`;
     profileAvatar.append(image);
   } else {
