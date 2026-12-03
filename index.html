@@ -1,304 +1,803 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Robby Dwi Cahyadi | Portofolio Mahasiswa Informatika</title>
-  <meta name="description" content="Portofolio resmi Robby Dwi Cahyadi, mahasiswa Informatika Universitas Satya Terra Bhinneka yang berfokus pada pengembangan web, mobile, dan UI/UX.">
-  <meta name="author" content="Robby Dwi Cahyadi">
-  <meta property="og:title" content="Robby Dwi Cahyadi | Portofolio">
-  <meta property="og:description" content="Profil, keterampilan, dan karya Robby Dwi Cahyadi dalam pengembangan web, mobile, dan UI/UX.">
-  <meta property="og:type" content="profile">
-  <link rel="stylesheet" href="style.css">
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Robby Dwi Cahyadi",
-      "description": "Mahasiswa Informatika Universitas Satya Terra Bhinneka yang berfokus pada pengembangan web, mobile, dan UI/UX.",
-      "email": "mailto:robydwicahyadi@gmail.com",
-      "telephone": "+6281264242997",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Medan",
-        "addressRegion": "Sumatera Utara"
-      },
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "Universitas Satya Terra Bhinneka"
-      },
-      "sameAs": [
-        "https://github.com/Robbydwicahyadi",
-        "https://www.instagram.com/rbby_16/"
-      ]
-    }
-  </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Robby Dwi Cahyadi | Portofolio Mahasiswa Informatika</title>
+
+    <meta name="description" content="Portofolio Robby Dwi Cahyadi, mahasiswa Informatika Universitas Satya Terra Bhinneka.">
+    <meta name="author" content="Robby Dwi Cahyadi">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Tampilan dasar jika CSS eksternal belum tersedia */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #202b3c;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .navbar {
+            background: #101e35;
+            padding: 18px 0;
+            color: white;
+        }
+
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            color: white;
+            font-size: 25px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: #64a5e8;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 22px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .hero {
+            background: #172b49;
+            color: white;
+            padding: 85px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .badge {
+            color: #8fc6ff;
+            font-weight: bold;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin: 18px 0;
+        }
+
+        .hero h1 span {
+            color: #75b7ff;
+        }
+
+        .hero-text p {
+            color: #d3dbea;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 11px 20px;
+            border-radius: 7px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background: #2879ce;
+            color: white;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid #8fc6ff;
+            color: inherit;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hero-card {
+            background: white;
+            color: #202b3c;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 25px #0002;
+        }
+
+        .profile-heading {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .avatar-circle {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 4px solid #2879ce;
+            flex-shrink: 0;
+        }
+
+        .profile-photo {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .nim {
+            color: #64748b;
+        }
+
+        .info-list div {
+            border-bottom: 1px solid #e5eaf0;
+            padding: 10px 0;
+        }
+
+        .profile-contact {
+            display: grid;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .profile-contact a {
+            color: #2879ce;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        .profile-edit-btn {
+            color: #2879ce;
+            margin-top: 18px;
+            width: 100%;
+        }
+
+        .section {
+            padding: 70px 0;
+        }
+
+        .bg-light {
+            background: #eaf0f7;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .section-header h2 {
+            color: #172b49;
+            font-size: 30px;
+        }
+
+        .skills-grid,
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .skill-card,
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            padding: 23px;
+            box-shadow: 0 4px 15px #0000000b;
+        }
+
+        .skill-card h3,
+        .project-card h3 {
+            color: #172b49;
+            margin-bottom: 12px;
+        }
+
+        .skill-tag,
+        .category-pill {
+            display: inline-block;
+            margin-top: 15px;
+            background: #e2efff;
+            color: #2465a7;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+        }
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            border: 1px solid #2879ce;
+            background: white;
+            color: #2879ce;
+            padding: 10px 18px;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .filter-btn.active {
+            background: #2879ce;
+            color: white;
+        }
+
+        .project-banner {
+            height: 130px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .banner-web { background: #214d78; }
+        .banner-code { background: #34465f; }
+        .banner-design { background: #687c9d; }
+        .banner-web2 { background: #172b49; }
+
+        .project-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-top: 18px;
+            flex-wrap: wrap;
+        }
+
+        .detail-btn {
+            border: none;
+            background: #2879ce;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        .footer {
+            background: #101e35;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            color: #8fc6ff;
+            text-decoration: none;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: #0009;
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal-box {
+            background: white;
+            color: #202b3c;
+            padding: 30px;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 550px;
+            position: relative;
+        }
+
+        .close-btn {
+            position: absolute;
+            right: 18px;
+            top: 12px;
+            border: none;
+            background: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        .modal-box h3 {
+            margin: 20px 0 10px;
+        }
+
+        .profile-form-grid {
+            display: grid;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .profile-form-grid label {
+            display: grid;
+            gap: 5px;
+        }
+
+        .profile-form-grid input {
+            padding: 10px;
+            border: 1px solid #ccd4df;
+            border-radius: 6px;
+            width: 100%;
+        }
+
+        .profile-form-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .profile-form-intro {
+            color: #64748b;
+        }
+
+        .form-help {
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .form-message {
+            margin-top: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-grid,
+            .skills-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .nav-content {
+                justify-content: center;
+            }
+
+            .nav-links {
+                justify-content: center;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <!-- Navigasi -->
-  <header class="navbar">
+
+<!-- NAVBAR -->
+<header class="navbar">
     <div class="container nav-content">
-      <a href="#" class="logo">Robby<span>.dev</span></a>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#tentang">Tentang</a></li>
-          <li><a href="#keterampilan">Keterampilan</a></li>
-          <li><a href="#karya">Karya &amp; Proyek</a></li>
-          <li><a href="#kontak">Kontak</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+        <a href="#" class="logo">Robby<span>.dev</span></a>
 
-  <!-- Bagian Perkenalan Singkat (Hero Section) -->
-  <section id="tentang" class="hero">
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#keterampilan">Keterampilan</a></li>
+                <li><a href="#karya">Karya & Proyek</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id="tentang" class="hero">
     <div class="container hero-grid">
-      <div class="hero-text">
-        <span class="badge">Portofolio Mahasiswa • S1 Informatika</span>
-        <h1>Halo, Saya <span id="heroName">Robby Dwi Cahyadi</span></h1>
+
+        <div class="hero-text">
+            <span class="badge">PORTOFOLIO MAHASISWA • S1 INFORMATIKA</span>
+
+            <h1>
+                Halo, Saya
+                <span id="heroName">Robby Dwi Cahyadi</span>
+            </h1>
+
+            <p>
+                Mahasiswa Program Studi Informatika di
+                Universitas Satya Terra Bhinneka dengan
+                NIM 2403311066. Saya memiliki minat dalam
+                pengembangan website, aplikasi mobile,
+                pemrograman, dan desain UI/UX.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#karya" class="btn btn-primary">Lihat Karya Saya</a>
+                <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+            </div>
+        </div>
+
+        <aside class="hero-card">
+            <div class="profile-heading">
+
+                <div class="avatar-circle">
+                    <img
+                        src="assets/portofolio_robby.jpeg"
+                        alt="Foto Robby Dwi Cahyadi"
+                        class="profile-photo"
+                        onerror="this.alt='Foto belum ditemukan';"
+                    >
+                </div>
+
+                <div>
+                    <h3 id="profileName">Robby Dwi Cahyadi</h3>
+                    <p class="nim" id="profileNim">NIM: 2403311066</p>
+                </div>
+            </div>
+
+            <div class="info-list">
+                <div>
+                    <strong>Kampus:</strong>
+                    <span id="profileCampus">Universitas Satya Terra Bhinneka</span>
+                </div>
+
+                <div>
+                    <strong>Fokus:</strong>
+                    <span id="profileFocus">Web, Mobile & UI/UX Design</span>
+                </div>
+
+                <div>
+                    <strong>Domisili:</strong>
+                    <span id="profileLocation">Medan, Sumatera Utara</span>
+                </div>
+            </div>
+
+            <div class="profile-contact">
+                <a id="profilePhone" href="https://wa.me/6281264242997"
+                   target="_blank" rel="noopener noreferrer">
+                    WhatsApp: 081264242997
+                </a>
+
+                <a id="profileEmail" href="mailto:robydwicahyadi@gmail.com">
+                    Email: robydwicahyadi@gmail.com
+                </a>
+
+                <a id="profileInstagram"
+                   href="https://www.instagram.com/rbby_16/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+                <a id="profileGithub"
+                   href="https://github.com/Robbydwicahyadi"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
+
+            <button class="btn btn-outline profile-edit-btn"
+                    id="editProfileButton">
+                Edit Profil
+            </button>
+        </aside>
+    </div>
+</section>
+
+<!-- KETERAMPILAN -->
+<section id="keterampilan" class="section bg-light">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Daftar Keterampilan</h2>
+            <p>Teknologi dan keahlian yang saya pelajari.</p>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Pengembangan Web</h3>
+                <p>
+                    HTML5, CSS3, JavaScript, Responsive Web Design,
+                    Git dan GitHub.
+                </p>
+                <span class="skill-tag">Web Development</span>
+            </div>
+
+            <div class="skill-card">
+                <h3>Pemrograman & Mobile</h3>
+                <p>
+                    Dart, Flutter, Python, Algoritma Struktur Data,
+                    dan Pengolahan Citra Digital.
+                </p>
+                <span class="skill-tag">Programming</span>
+            </div>
+
+            <div class="skill-card">
+                <h3>Desain UI/UX</h3>
+                <p>
+                    Wireframing, Prototyping Figma,
+                    desain poster dan antarmuka.
+                </p>
+                <span class="skill-tag">UI/UX Design</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROYEK -->
+<section id="karya" class="section">
+    <div class="container">
+
+        <div class="section-header">
+            <h2>Karya & Proyek Mahasiswa</h2>
+            <p>Beberapa proyek dalam bidang teknologi dan desain.</p>
+        </div>
+
+        <div class="filter-buttons" id="filterButtons">
+            <button class="filter-btn active" data-filter="semua">
+                Semua Karya
+            </button>
+
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="desain">Desain</button>
+            <button class="filter-btn" data-filter="pemrograman">
+                Pemrograman
+            </button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+
+            <article class="project-card" data-category="web">
+                <div class="project-banner banner-web">
+                    WEB APPLICATION
+                </div>
+
+                <span class="category-pill">Web</span>
+
+                <h3>Aplikasi Web Deteksi Tepi Citra Digital</h3>
+
+                <p>
+                    Aplikasi berbasis browser menggunakan HTML,
+                    CSS, dan JavaScript untuk pemrosesan citra digital.
+                </p>
+
+                <div class="project-footer">
+                    <small>HTML • CSS • JavaScript</small>
+
+                    <button class="detail-btn"
+                        onclick="bukaDetail('Aplikasi Web Deteksi Tepi Citra Digital','Web','Proyek pengolahan citra digital menggunakan algoritma Canny, LoG, DoG, dan Scharr.')">
+                        Detail
+                    </button>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="pemrograman">
+                <div class="project-banner banner-code">
+                    MOBILE & DART
+                </div>
+
+                <span class="category-pill">Pemrograman</span>
+
+                <h3>Portal Akademik Mahasiswa</h3>
+
+                <p>
+                    Aplikasi mobile untuk memantau IPS, jadwal kuliah,
+                    daftar tugas dan aktivitas mahasiswa.
+                </p>
+
+                <div class="project-footer">
+                    <small>Dart • Flutter</small>
+
+                    <button class="detail-btn"
+                        onclick="bukaDetail('Portal Akademik Mahasiswa','Pemrograman','Aplikasi akademik berbasis Flutter dengan fitur jadwal kuliah, pengelolaan tugas dan perhitungan IPS.')">
+                        Detail
+                    </button>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="desain">
+                <div class="project-banner banner-design">
+                    UI/UX PROTOTYPE
+                </div>
+
+                <span class="category-pill">Desain</span>
+
+                <h3>Redesign UI/UX E-Learning Kampus</h3>
+
+                <p>
+                    Perancangan ulang sistem pembelajaran daring
+                    dengan tampilan modern dan ramah pengguna.
+                </p>
+
+                <div class="project-footer">
+                    <small>Figma • UI/UX</small>
+
+                    <button class="detail-btn"
+                        onclick="bukaDetail('Redesign UI/UX E-Learning Kampus','Desain','Perancangan antarmuka e-learning untuk memudahkan mahasiswa mengakses materi dan mengumpulkan tugas.')">
+                        Detail
+                    </button>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="web">
+                <div class="project-banner banner-web2">
+                    CLOUD PORTFOLIO
+                </div>
+
+                <span class="category-pill">Web</span>
+
+                <h3>Website Portofolio Pribadi</h3>
+
+                <p>
+                    Website profil pribadi yang dibuat menggunakan
+                    HTML, CSS dan JavaScript.
+                </p>
+
+                <div class="project-footer">
+                    <small>HTML • CSS • JS</small>
+
+                    <button class="detail-btn"
+                        onclick="bukaDetail('Website Portofolio Pribadi','Web','Website profil pribadi untuk memperkenalkan identitas, keterampilan dan hasil proyek mahasiswa.')">
+                        Detail
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="kontak" class="footer">
+    <div class="container">
+
         <p>
-          Mahasiswa Program Studi Informatika di Universitas Satya Terra Bhinneka (NIM: <span id="heroNim">2403311066</span>). 
-          Saya memiliki minat besar pada pengembangan aplikasi web modern, perancangan antarmuka (UI/UX), 
-          serta pengolahan citra digital dan pemrograman mobile.
+            © 2026 Robby Dwi Cahyadi (2403311066)
+            — Universitas Satya Terra Bhinneka
         </p>
-        <div class="hero-actions">
-          <a href="#karya" class="btn btn-primary">Lihat Karya Saya</a>
-          <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+
+        <div class="social-links">
+            <a href="https://wa.me/6281264242997"
+               target="_blank" rel="noopener noreferrer">WhatsApp</a>
+
+            <a href="mailto:robydwicahyadi@gmail.com">Email</a>
+
+            <a href="https://github.com/Robbydwicahyadi"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+
+            <a href="https://www.instagram.com/rbby_16/"
+               target="_blank" rel="noopener noreferrer">Instagram</a>
         </div>
-      </div>
-      <aside class="hero-card" aria-label="Profil Robby Dwi Cahyadi">
-        <div class="profile-heading">
-          <div class="avatar-circle" id="profileAvatar" aria-label="Foto profil Robby Dwi Cahyadi">
-            <img src="profil.jpg" alt="Foto profil Robby Dwi Cahyadi">
-          </div>
-          <div>
-            <h3 id="profileName">Robby Dwi Cahyadi</h3>
-            <p class="nim" id="profileNim">NIM: 2403311066</p>
-          </div>
-        </div>
-        <div class="info-list">
-          <div><strong>Kampus:</strong> <span id="profileCampus">Universitas Satya Terra Bhinneka</span></div>
-          <div><strong>Fokus:</strong> <span id="profileFocus">Web, Mobile &amp; UI/UX Design</span></div>
-          <div><strong>Domisili:</strong> <span id="profileLocation">Medan, Sumatera Utara</span></div>
-        </div>
-        <div class="profile-contact" aria-label="Kontak profil">
-          <a id="profilePhone" href="tel:081264242997">Telepon: 081264242997</a>
-          <a id="profileEmail" href="mailto:robydwicahyadi@gmail.com">Email: robydwicahyadi@gmail.com</a>
-          <a id="profileInstagram" href="https://www.instagram.com/rbby_16/" target="_blank" rel="noopener noreferrer">Instagram</a>
-          <a id="profileGithub" href="https://github.com/Robbydwicahyadi" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-        <button class="btn btn-outline profile-edit-btn" id="editProfileButton" type="button">Edit Profil</button>
-      </aside>
+
     </div>
-  </section>
+</footer>
 
-  <!-- Bagian Daftar Keterampilan -->
-  <section id="keterampilan" class="section bg-light">
-    <div class="container">
-      <div class="section-header">
-        <h2>Daftar Keterampilan</h2>
-        <p>Teknologi dan keahlian yang saya kuasai selama perkuliahan dan proyek mandiri.</p>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3>Pengembangan Web</h3>
-          <p>HTML5, CSS3, JavaScript (ES6+), Responsive Web Design, Git &amp; GitHub Deployment.</p>
-          <span class="skill-tag">Web</span>
-        </div>
-        <div class="skill-card">
-          <h3>Pemrograman &amp; Mobile</h3>
-          <p>Dart &amp; Flutter, Python, Algoritma Struktur Data, serta Pengolahan Citra Digital.</p>
-          <span class="skill-tag">Pemrograman</span>
-        </div>
-        <div class="skill-card">
-          <h3>Desain UI/UX &amp; Grafis</h3>
-          <p>Wireframing, Prototyping di Figma, Desain Poster Digital, dan Sistem Desain Antarmuka.</p>
-          <span class="skill-tag">Desain</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Bagian Karya / Proyek dengan Filter JavaScript -->
-  <section id="karya" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2>Karya &amp; Proyek Mahasiswa</h2>
-        <p>Gunakan tombol filter di bawah untuk menyaring karya berdasarkan kategori.</p>
-      </div>
-
-      <!-- Tombol Filter JavaScript -->
-      <div class="filter-buttons" id="filterButtons">
-        <button class="filter-btn active" data-filter="semua">Semua Karya (4)</button>
-        <button class="filter-btn" data-filter="web">Web</button>
-        <button class="filter-btn" data-filter="desain">Desain</button>
-        <button class="filter-btn" data-filter="pemrograman">Pemrograman</button>
-      </div>
-
-      <!-- Daftar Kartu Proyek (Minimal 3 karya sesuai tugas) -->
-      <div class="projects-grid" id="projectsGrid">
-        <!-- Karya 1: Web -->
-        <article class="project-card" data-category="web">
-          <div class="project-banner banner-web">
-            <span>WEB APPLICATION</span>
-          </div>
-          <div class="project-body">
-            <span class="category-pill pill-web">Web</span>
-            <h3>Aplikasi Web Deteksi Tepi Citra Digital</h3>
-            <p>
-              Aplikasi berbasis browser menggunakan HTML5 Canvas dan JavaScript untuk memproses 
-              deteksi tepi metode Canny, LoG, DoG, dan Scharr secara real-time.
-            </p>
-            <div class="project-footer">
-              <small>HTML • CSS • JavaScript</small>
-              <button class="detail-btn" onclick="bukaDetail(
-                'Aplikasi Web Deteksi Tepi Citra Digital',
-                'Web',
-                'Proyek praktikum Pengolahan Citra Digital yang mengimplementasikan algoritma konvolusi Gaussian Blur, operator gradien Sobel/Scharr, Non-Maximum Suppression (Canny), serta Laplacian of Gaussian langsung di sisi klien tanpa server backend.'
-              )">Detail</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Karya 2: Pemrograman -->
-        <article class="project-card" data-category="pemrograman">
-          <div class="project-banner banner-code">
-            <span>MOBILE &amp; DART</span>
-          </div>
-          <div class="project-body">
-            <span class="category-pill pill-code">Pemrograman</span>
-            <h3>Portal Akademik Mahasiswa (Flutter)</h3>
-            <p>
-              Aplikasi mobile untuk memantau Indeks Prestasi Semester (IPS 1–5), jadwal kuliah, 
-              manajemen daftar tugas, dan aktivitas kemahasiswaan.
-            </p>
-            <div class="project-footer">
-              <small>Dart • Flutter • Material 3</small>
-              <button class="detail-btn" onclick="bukaDetail(
-                'Portal Akademik Mahasiswa (Flutter)',
-                'Pemrograman',
-                'Aplikasi manajemen akademik berbasis Flutter dengan fitur perhitungan IPS dan IPK otomatis dari Semester 1 hingga 5, pengelola jadwal perkuliahan harian, serta pencatatan tugas dengan status penyelesaian.'
-              )">Detail</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Karya 3: Desain -->
-        <article class="project-card" data-category="desain">
-          <div class="project-banner banner-design">
-            <span>UI/UX PROTOTYPE</span>
-          </div>
-          <div class="project-body">
-            <span class="category-pill pill-design">Desain</span>
-            <h3>Redesign UI/UX E-Learning Kampus</h3>
-            <p>
-              Perancangan ulang tata letak sistem pembelajaran daring agar lebih ramah pengguna 
-              di perangkat mobile dengan navigasi kartu yang bersih.
-            </p>
-            <div class="project-footer">
-              <small>Figma • Wireframe • Design System</small>
-              <button class="detail-btn" onclick="bukaDetail(
-                'Redesign UI/UX E-Learning Kampus',
-                'Desain',
-                'Studi kasus perancangan antarmuka pengguna untuk meningkatkan aksesibilitas mahasiswa saat mengunduh materi kuliah dan mengumpulkan tugas melalui layar smartphone.'
-              )">Detail</button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Karya 4: Web -->
-        <article class="project-card" data-category="web">
-          <div class="project-banner banner-web2">
-            <span>CLOUD PORTFOLIO</span>
-          </div>
-          <div class="project-body">
-            <span class="category-pill pill-web">Web</span>
-            <h3>Website Portofolio &amp; Cloud Deployment</h3>
-            <p>
-              Website profil interaktif yang dikelola menggunakan Git version control di GitHub 
-              dan dipublikasikan secara otomatis melalui platform cloud Vercel.
-            </p>
-            <div class="project-footer">
-              <small>HTML • CSS • JS • Vercel</small>
-              <button class="detail-btn" onclick="bukaDetail(
-                'Website Portofolio & Cloud Deployment',
-                'Web',
-                'Implementasi alur kerja DevOps dasar dengan menghubungkan repositori GitHub ke Vercel untuk continuous deployment website statis secara cepat dan responsif.'
-              )">Detail</button>
-            </div>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer / Kontak -->
-  <footer id="kontak" class="footer">
-    <div class="container footer-content">
-      <p>&copy; 2026 <span id="footerProfileName">Robby Dwi Cahyadi</span> (<span id="footerProfileNim">2403311066</span>) — <span id="footerProfileCampus">Universitas Satya Terra Bhinneka</span></p>
-      <div class="social-links">
-        <a id="footerProfilePhone" href="tel:081264242997">Telepon: 081264242997</a>
-        <a id="footerProfileEmail" href="mailto:robydwicahyadi@gmail.com">Email: robydwicahyadi@gmail.com</a>
-        <a id="footerProfileGithub" href="https://github.com/Robbydwicahyadi" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a id="footerProfileInstagram" href="https://www.instagram.com/rbby_16/" target="_blank" rel="noopener noreferrer">Instagram</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Modal Detail Proyek -->
-  <div id="projectModal" class="modal">
+<!-- MODAL DETAIL -->
+<div id="projectModal" class="modal">
     <div class="modal-box">
-      <span class="close-btn" onclick="tutupDetail()">&times;</span>
-      <span id="modalCategory" class="category-pill pill-web">Kategori</span>
-      <h3 id="modalTitle">Judul Proyek</h3>
-      <p id="modalDesc">Deskripsi lengkap proyek akan tampil di sini.</p>
-      <button class="btn btn-primary" onclick="tutupDetail()">Tutup</button>
-    </div>
-  </div>
 
-  <!-- Modal Edit Profil -->
-  <div id="profileModal" class="modal" aria-hidden="true">
-    <div class="modal-box profile-modal-box">
-      <button class="close-btn" id="closeProfileModal" type="button" aria-label="Tutup form edit profil">&times;</button>
-      <h3>Edit Profil</h3>
-      <p class="profile-form-intro">Perbarui informasi profil dan tautan kontak Anda.</p>
-      <form id="profileForm">
-        <div class="profile-form-grid">
-          <label>Nama lengkap
-            <input name="name" type="text" required maxlength="80">
-          </label>
-          <label>NIM
-            <input name="nim" type="text" maxlength="30">
-          </label>
-          <label>Kampus
-            <input name="campus" type="text" maxlength="100">
-          </label>
-          <label>Fokus
-            <input name="focus" type="text" maxlength="100">
-          </label>
-          <label>Domisili
-            <input name="location" type="text" maxlength="100">
-          </label>
-          <label>Link Instagram
-            <input name="instagram" type="url" placeholder="https://www.instagram.com/username/">
-          </label>
-          <label>Link GitHub
-            <input name="github" type="url" placeholder="https://github.com/username">
-          </label>
-          <label class="photo-upload">Foto profil
-            <input name="photo" type="file" accept="image/*">
-            <span class="form-help">Opsional, format gambar maksimal 2 MB.</span>
-          </label>
-        </div>
-        <p id="profileFormMessage" class="form-message" role="status" aria-live="polite"></p>
-        <div class="profile-form-actions">
-          <button class="btn btn-outline" id="cancelProfileEdit" type="button">Batal</button>
-          <button class="btn btn-primary" type="submit">Simpan Profil</button>
-        </div>
-      </form>
-    </div>
-  </div>
+        <button class="close-btn" onclick="tutupDetail()">×</button>
 
-  <script src="script.js"></script>
+        <span id="modalCategory" class="category-pill">Kategori</span>
+
+        <h3 id="modalTitle">Judul Proyek</h3>
+
+        <p id="modalDesc"></p>
+
+        <button class="btn btn-primary" onclick="tutupDetail()">
+            Tutup
+        </button>
+
+    </div>
+</div>
+
+<!-- MODAL EDIT PROFIL -->
+<div id="profileModal" class="modal">
+    <div class="modal-box">
+
+        <button class="close-btn" id="closeProfileModal">×</button>
+
+        <h3>Edit Profil</h3>
+
+        <p class="profile-form-intro">
+            Perbarui informasi profil Anda.
+        </p>
+
+        <form id="profileForm">
+
+            <div class="profile-form-grid">
+
+                <label>Nama Lengkap
+                    <input name="name" type="text" required>
+                </label>
+
+                <label>NIM
+                    <input name="nim" type="text">
+                </label>
+
+                <label>Kampus
+                    <input name="campus" type="text">
+                </label>
+
+                <label>Fokus
+                    <input name="focus" type="text">
+                </label>
+
+                <label>Domisili
+                    <input name="location" type="text">
+                </label>
+
+                <label>Link Instagram
+                    <input name="instagram" type="url">
+                </label>
+
+                <label>Link GitHub
+                    <input name="github" type="url">
+                </label>
+
+                <label>Foto Profil
+                    <input name="photo" type="file" accept="image/*">
+                    <span class="form-help">
+                        Format gambar maksimal 2 MB.
+                    </span>
+                </label>
+
+            </div>
+
+            <p id="profileFormMessage" class="form-message"></p>
+
+            <div class="profile-form-actions">
+                <button class="btn btn-outline"
+                        id="cancelProfileEdit" type="button">
+                    Batal
+                </button>
+
+                <button class="btn btn-primary" type="submit">
+                    Simpan Profil
+                </button>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
 </body>
 </html>
